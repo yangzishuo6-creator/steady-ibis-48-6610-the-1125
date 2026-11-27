@@ -1,8 +1,8 @@
-# Write the contest entry as UTF-8 and report its length before the newline.
+# The contest limit applies to the UTF-8 file, including the trailing newline.
 import os
 from pathlib import Path
 
-TEXT = "May I buy you a drink? I found the cheapest one that still counts as flirting."
+TEXT = "May I buy you a drink? My logs suggest you respond well to liquids."
 
 
 def main():
